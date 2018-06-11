@@ -7,6 +7,7 @@ Wiki changed for successful build of OpenBTS in Ubuntu Server 12.04 LTS with USP
   - [Tools](#tools)
   - [Components](#components)
 - [Selecting a Branch or Tag](#selecting-a-branch-or-tag)
+- [Compiling and installing previous dependencies](#compiling-and-installing-previous-dependencies)
 - [Building](#building)
 - [Installing](#installing)
 - [Exploring](#exploring)
@@ -105,6 +106,12 @@ Before building, you should choose which branch or tag you'd like to compile usi
 $ ./switchto.sh 5.0
 ```
 
+Now change the downloading link for libcoredump for the one below (attached the whole line):
+`./libcoredumper/build.sh: Line 28`
+```
+sayAndDo wget https://storage.googleapis.com/google-code-archive-downloads/v2/code.google.com/google-coredumper/coredumper-1.2.1.tar.gz
+```
+
 # Compiling and installing previous dependencies
 Compiling and installing some dependencies
 ```
@@ -113,6 +120,29 @@ make
 sudo make install
 sudo ldconfig
 cd ..
+```
+
+Installing zmq
+Adding repos:
+```
+sudo apt-get install software-properties-common python-software-properties
+sudo add-apt-repository ppa:chris-lea/zeromq
+sudo apt-get update
+```
+Installing components:
+```
+sudo apt-get install libzmq3
+sudo apt-get install libzmq3-dev
+sudo apt-get install python-zmq 
+```
+Note that we installed libzmq3 instead of libzmq5, the one required in ./build.sh, so we will change the dependency requirement. Lines 132 - 134 should be modified and left like the lines below (just remove libzmq5 and write libzmq3)
+
+`./build.sh: Lines 132 - 134`
+```
+# zmq
+installIfMissing libzmq3-dev
+installIfMissing libzmq3
+installIfMissing python-zmq
 ```
 
 # Building
