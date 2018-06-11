@@ -135,15 +135,6 @@ sudo apt-get install libzmq3
 sudo apt-get install libzmq3-dev
 sudo apt-get install python-zmq 
 ```
-Note that we installed libzmq3 instead of libzmq5, the one required in ./build.sh, so we will change the dependency requirement. Lines 132 - 134 should be modified and left like the lines below (just remove libzmq5 and write libzmq3)
-
-`./build.sh: Lines 132 - 134`
-```
-# zmq
-installIfMissing libzmq3-dev
-installIfMissing libzmq3
-installIfMissing python-zmq
-```
 
 # Building
 
