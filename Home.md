@@ -1,4 +1,4 @@
-Wiki changed for successful build of OpenBTS in Ubuntu Server 12.04 LTS with USPR 2901 or Ettus B210
+Wiki changed for successful building of OpenBTS in Ubuntu Server 12.04 LTS with USPR 2901 or Ettus B210
 
 - [Development Environment](#development-environment)
   - [Install Base Operating System](#install-base-operating-system)
@@ -160,7 +160,7 @@ To have Aptitude resolve the dependencies, execute the following:
 $ sudo apt-get -f install
 ```
 
-When prompted about overwriting existing configuration files, use your own judgement. It is recommended to overwrite all files to make sure things work out of the box. However, overwriting ```/etc/network/interfaces``` will set your system to a static IP instead of whatever you had configured previously.
+When prompted about overwriting existing configuration files, use your own judgment. It is recommended to overwrite all files to make sure things work out of the box. However, overwriting ```/etc/network/interfaces``` will set your system to a static IP instead of whatever you had configured previously.
 
 # Running
 
@@ -355,7 +355,7 @@ To have Aptitude resolve the dependencies, execute the following:
 $ sudo apt-get -f install
 ```
 
-When prompted about overwriting existing configuration files, use your own judgement. It is recommended to overwrite all files to make sure things work out of the box. However, overwriting ```/etc/network/interfaces``` will set your system to a static IP instead of whatever you had configured previously.
+When prompted about overwriting existing configuration files, use your own judgment. It is recommended to overwrite all files to make sure things work out of the box. However, overwriting ```/etc/network/interfaces``` will set your system to a static IP instead of whatever you had configured previously.
 
 # Running
 
