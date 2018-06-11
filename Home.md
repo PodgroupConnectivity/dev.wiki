@@ -150,7 +150,7 @@ installIfMissing python-zmq
 The ```build.sh``` script will automatically install any build dependencies (building them manually when required). After dependencies are taken care of, each component is compiled into an installable package.
 
 ```
-$ ./build.sh <radio-type>
+$ ./build.sh B210
 ```
 
 Compiled packages are now in a new directory named ```BUILDS/sometimestamp```.
