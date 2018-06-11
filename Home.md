@@ -1,4 +1,4 @@
-Wiki changed for succesfull build of OpenBTS in Ubuntu Server 12.04 LTS with USPR 2901 or Ettus B210
+Wiki changed for successful build of OpenBTS in Ubuntu Server 12.04 LTS with USPR 2901 or Ettus B210
 
 - [Development Environment](#development-environment)
   - [Install Base Operating System](#install-base-operating-system)
@@ -21,7 +21,7 @@ _[Click here](https://wush.net/trac/rangepublic/wiki) to view more complete docu
 
 # Development Environment
 
-Use this section to setup a development environment that is identical to those used internally at Range Networks. We are working to support other development environments setups in the future but this one is guaranteed to work.
+Use this section to set up a development environment that is identical to those used internally at Range Networks. We are working to support other development environments setups in the future but this one is guaranteed to work.
 
 ## Install Base Operating System
 
@@ -29,7 +29,7 @@ _Note: The AMD64 architecture is now building correctly on all packages but has 
 
 If you're already running Ubuntu Desktop or Server 32-bit 12.04, you can skip this section.
 
-1. download Ubuntu Server 32-bit 12.04.4 LTS [from here](http://sunsite.rediris.es/mirror/ubuntu-releases/precise/ubuntu-12.04.4-server-i386.iso)
+1. download Ubuntu Server 32-bit 12.04.5 LTS [from here](http://releases.ubuntu.com/12.04/ubuntu-12.04.5-server-i386.iso)
 1. boot the .iso on a fresh machine (VMWare virtual machines are also often used)
 1. select "English" for language
 1. press F4
@@ -55,7 +55,7 @@ If you're already running Ubuntu Desktop or Server 32-bit 12.04, you can skip th
 
 ## Update Git
 
-The OpenBTS project utilizes several new features in Git. To make sure your client is compatible (e.g. newer than 1.8.2), perform the following.
+The OpenBTS project utilizes several new features in Git. To make sure your client is compatible (version >=1.8.2), perform the following.
 
 ```
 $ sudo apt-get install software-properties-common python-software-properties
